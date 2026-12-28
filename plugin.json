@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "jeamy.repo-sync",
+	"version": "0.1.0",
+	"title": "Repo Sync",
+	"description": "Shows how your GitHub repositories on one or more machines stand against GitHub, and pulls, pushes or merges them on a click."
+}
