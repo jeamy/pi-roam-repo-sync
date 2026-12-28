@@ -50,6 +50,10 @@ and the like). For more, the owner of the Pi writes `~/.config/pi-roam-plugins/r
 }
 ```
 
+> **Tip: ask your agent.** You don't have to write this by hand. In a session on that machine, say for example:
+> *"Set up the Repo Sync plugin for this machine and my laptop. Read its README first, suggest groups for my repositories, and show me the file before you write it."*
+> The agent can also explain each setting. Read the file before you rely on it.
+
 - `roots`: repositories are found right in a folder or one level below it, and only those whose `origin` is on GitHub.
 - `ssh`: the host the machine is reached over, from the `~/.ssh/config` of the user Pi runs as, without a password
   prompt. The machine whose own `hostname` is given is read directly, so the same file works on each. Every machine uses
